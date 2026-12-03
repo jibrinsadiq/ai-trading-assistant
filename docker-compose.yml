@@ -1,0 +1,26 @@
+services:
+  api:
+    build: .
+    env_file: .env
+    command: uvicorn app.api:app --host 0.0.0.0 --port 8000
+    ports: ["${API_PORT:-8000}:8000"]
+    volumes:
+      - sqlite-data:/app/data          # app.db (users, briefs, approvals, tasks, audit, traces) + checkpoints.db
+      - chroma-data:/app/data/chroma   # local vector index (offline mode)
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 10s
+      retries: 6
+  ui:
+    build: .
+    env_file: .env
+    environment:
+      API_URL: http://api:8000
+    command: streamlit run ui/streamlit_app.py --server.port 8501 --server.address 0.0.0.0 --server.headless true --browser.gatherUsageStats false
+    ports: ["${UI_PORT:-8501}:8501"]
+    depends_on:
+      api:
+        condition: service_healthy
+volumes:
+  sqlite-data:
+  chroma-data:

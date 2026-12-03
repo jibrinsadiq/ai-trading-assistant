@@ -1,6 +1,6 @@
 # AI Trading Assistant MVP: Architecture, Plan, Acceptance Criteria
 
-Status: **awaiting approval**. Nothing gets built until this is approved.
+Status: **approved and built**. All acceptance criteria below were verified offline.
 
 ## 1. Architecture
 
@@ -58,12 +58,12 @@ Dockerfile  docker-compose.yml  .env.example  .gitignore  README.md  ARCHITECTUR
 
 ## 4. Acceptance criteria
 
-- [ ] `pytest` is all green offline. Covers: verifier blocks an invented number; every brief number maps to a source; manager can't see other markets; held brief can't be sent without an analyst; only head_of_trading approves, and approval resumes the graph; drivers agent finds the DE stock cause; listener ignores small talk; settings load from .env when run from another folder.
-- [ ] `py eval/run_eval.py` writes `eval/report.json`. Hallucinated-number rate = 0. Golden set has ≥15 questions (3 stories, 3 unanswerable, 2 out of scope).
-- [ ] Demo steps 1–6 work offline with no keys and no internet.
-- [ ] `APP_MODE=live` with missing vars fails at startup, naming them. `scripts/check_env.py` prints set/unset only, never values.
-- [ ] API and UI find free ports automatically.
-- [ ] ROI is shown only as a placeholder formula. No invented business numbers.
+- [x] `pytest` is all green offline. Covers: verifier blocks an invented number; every brief number maps to a source; manager can't see other markets; held brief can't be sent without an analyst; only head_of_trading approves, and approval resumes the graph; drivers agent finds the DE stock cause; listener ignores small talk; settings load from .env when run from another folder.
+- [x] `py eval/run_eval.py` writes `eval/report.json`. Hallucinated-number rate = 0. Golden set has ≥15 questions (3 stories, 3 unanswerable, 2 out of scope).
+- [x] Demo steps 1–6 work offline with no keys and no internet.
+- [x] `APP_MODE=live` with missing vars fails at startup, naming them. `scripts/check_env.py` prints set/unset only, never values.
+- [x] API and UI find free ports automatically.
+- [x] ROI is shown only as a placeholder formula. No invented business numbers.
 
 ## 5. Notes, risks and long-running steps
 

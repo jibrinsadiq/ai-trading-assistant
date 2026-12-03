@@ -1,0 +1,476 @@
+{
+  "summary": {
+    "mode": "offline",
+    "questions": 19,
+    "route_accuracy": 1.0,
+    "numeric_exactness": 1.0,
+    "hallucinated_number_rate": 0.0,
+    "numbers_checked": 53,
+    "citation_accuracy": 1.0,
+    "driver_accuracy": 1.0,
+    "retrieval_hit_at_4": 1.0,
+    "retrieval_mrr": 0.95,
+    "correct_idk_rate": 1.0,
+    "latency_ms_avg": 71.5,
+    "latency_ms_max": 778.3
+  },
+  "questions": [
+    {
+      "id": "story_de_dresses",
+      "user": "mgr_de",
+      "q": "why did Dresses drop in Germany last week?",
+      "expected_intent": "why",
+      "intent": "why",
+      "route_ok": true,
+      "answer": "Germany Dresses net sales moved -18.0% [S1] week on week (£122.2k [S2] vs £149.0k [S3]). Main driver: Stock cover collapsed to 1.1 wks [S4] (-81.8% [S5] WoW), breaking size curves, which drove conversion down -0.47pp [S6]. Also: Lower average order value -3.5% [S7]. Context: The German distribution centre migration delayed inbound replenishment for dresses in weeks forty-seven and forty-eight. [K1]",
+      "verdict": "pass",
+      "trace_id": "d7f81c9998aa4d39",
+      "latency_ms": 778.3,
+      "hallucinated": [],
+      "numbers_expected": [
+        "-18.0%",
+        "1.1 wks"
+      ],
+      "numbers_missing": [],
+      "numeric_ok": true,
+      "citation_ok": true,
+      "citations_missing": [],
+      "driver_ok": true
+    },
+    {
+      "id": "story_fr_denim",
+      "user": "hot",
+      "q": "why did Denim drop in France last week?",
+      "expected_intent": "why",
+      "intent": "why",
+      "route_ok": true,
+      "answer": "France Denim net sales moved -15.0% [S1] week on week (£75.0k [S2] vs £88.3k [S3]). Main driver: A competitor ran a 30.0% [S4] promotion, pushing our price index to 118.0 [S5], so we looked expensive. Also: Lower conversion -0.27pp [S6]; Lower traffic -4.0% [S7]. Context: The promotion was heavily featured in social advertising and on marketplace homepages. [K3]",
+      "verdict": "pass",
+      "trace_id": "3d6e40c940584dee",
+      "latency_ms": 46.3,
+      "hallucinated": [],
+      "numbers_expected": [
+        "-15.0%",
+        "30.0%"
+      ],
+      "numbers_missing": [],
+      "numeric_ok": true,
+      "citation_ok": true,
+      "citations_missing": [],
+      "driver_ok": true
+    },
+    {
+      "id": "story_uk_knitwear",
+      "user": "hot",
+      "q": "why did Knitwear sales rise in the UK last week?",
+      "expected_intent": "why",
+      "intent": "why",
+      "route_ok": true,
+      "answer": "United Kingdom Knitwear net sales moved +38.6% [S1] week on week (£139.7k [S2] vs £100.8k [S3]). Main driver: Higher traffic +20.0% [S4]. Also: Full-price selling lifted gross margin +4.00pp [S5]; Higher conversion +0.26pp [S6]. Context: A cold snap hit the United Kingdom in week forty-eight with temperatures well below seasonal norms. [K1]",
+      "verdict": "pass",
+      "trace_id": "41bf9731bf884ac0",
+      "latency_ms": 36.8,
+      "hallucinated": [],
+      "numbers_expected": [
+        "+38.6%"
+      ],
+      "numbers_missing": [],
+      "numeric_ok": true,
+      "citation_ok": true,
+      "citations_missing": [],
+      "driver_ok": true
+    },
+    {
+      "id": "de_net_sales",
+      "user": "mgr_de",
+      "q": "what were net sales in Germany last week?",
+      "expected_intent": "metric_lookup",
+      "intent": "metric_lookup",
+      "route_ok": true,
+      "answer": "Net sales, DE all categories, 2026-W48: £511.5k [S1], -4.7% [S2] vs the prior week (£536.7k [S3]).",
+      "verdict": "pass",
+      "trace_id": "81480f96d4644863",
+      "latency_ms": 33.4,
+      "hallucinated": [],
+      "numbers_expected": [
+        "£511.5k",
+        "-4.7%"
+      ],
+      "numbers_missing": [],
+      "numeric_ok": true,
+      "citation_ok": true,
+      "citations_missing": []
+    },
+    {
+      "id": "de_conversion",
+      "user": "mgr_de",
+      "q": "what was conversion in DE last week?",
+      "expected_intent": "metric_lookup",
+      "intent": "metric_lookup",
+      "route_ok": true,
+      "answer": "Conversion, DE all categories, 2026-W48: 2.78% [S1], -0.10pp [S2] vs the prior week (2.88% [S3]).",
+      "verdict": "pass",
+      "trace_id": "7a93a1426ed7420f",
+      "latency_ms": 32.3,
+      "hallucinated": [],
+      "numbers_expected": [
+        "2.78%"
+      ],
+      "numbers_missing": [],
+      "numeric_ok": true,
+      "citation_ok": true,
+      "citations_missing": []
+    },
+    {
+      "id": "de_dresses_cover",
+      "user": "mgr_de",
+      "q": "what was stock cover for Dresses in Germany last week?",
+      "expected_intent": "metric_lookup",
+      "intent": "metric_lookup",
+      "route_ok": true,
+      "answer": "Stock cover, DE Dresses, 2026-W48: 1.1 wks [S1], -81.8% [S2] vs the prior week (6.1 wks [S3]).",
+      "verdict": "pass",
+      "trace_id": "a662a0eb7c1749fc",
+      "latency_ms": 29.6,
+      "hallucinated": [],
+      "numbers_expected": [
+        "1.1 wks"
+      ],
+      "numbers_missing": [],
+      "numeric_ok": true,
+      "citation_ok": true,
+      "citations_missing": []
+    },
+    {
+      "id": "fr_denim_price_index",
+      "user": "hot",
+      "q": "what was the price index for Denim in France last week?",
+      "expected_intent": "metric_lookup",
+      "intent": "metric_lookup",
+      "route_ok": true,
+      "answer": "Price index vs competitors, FR Denim, 2026-W48: 118.0 [S1], +18.8% [S2] vs the prior week (99.3 [S3]).",
+      "verdict": "pass",
+      "trace_id": "3e9a545ea3c84cd7",
+      "latency_ms": 31.1,
+      "hallucinated": [],
+      "numbers_expected": [
+        "118.0"
+      ],
+      "numbers_missing": [],
+      "numeric_ok": true,
+      "citation_ok": true,
+      "citations_missing": []
+    },
+    {
+      "id": "uk_knit_aov_w47",
+      "user": "hot",
+      "q": "what was AOV for Knitwear in the UK in week 47?",
+      "expected_intent": "metric_lookup",
+      "intent": "metric_lookup",
+      "route_ok": true,
+      "answer": "Average order value, UK Knitwear, 2026-W47: £59.98 [S1], -0.9% [S2] vs the prior week (£60.53 [S3]).",
+      "verdict": "pass",
+      "trace_id": "03921fea4ebd4ff9",
+      "latency_ms": 31.7,
+      "hallucinated": [],
+      "numbers_expected": [
+        "£59.98"
+      ],
+      "numbers_missing": [],
+      "numeric_ok": true,
+      "citation_ok": true,
+      "citations_missing": []
+    },
+    {
+      "id": "se_shoes_sessions",
+      "user": "hot",
+      "q": "what were sessions for Shoes in Sweden last week?",
+      "expected_intent": "metric_lookup",
+      "intent": "metric_lookup",
+      "route_ok": true,
+      "answer": "Sessions, SE Shoes, 2026-W48: 13,821 [S1], -2.2% [S2] vs the prior week (14,128 [S3]).",
+      "verdict": "pass",
+      "trace_id": "75007a397c5b4334",
+      "latency_ms": 32.6,
+      "hallucinated": [],
+      "numbers_expected": [
+        "13,821"
+      ],
+      "numbers_missing": [],
+      "numeric_ok": true,
+      "citation_ok": true,
+      "citations_missing": []
+    },
+    {
+      "id": "uk_knit_margin",
+      "user": "hot",
+      "q": "what was gross margin for Knitwear in the UK last week?",
+      "expected_intent": "metric_lookup",
+      "intent": "metric_lookup",
+      "route_ok": true,
+      "answer": "Gross margin, UK Knitwear, 2026-W48: 63.8% [S1], +4.00pp [S2] vs the prior week (59.8% [S3]).",
+      "verdict": "pass",
+      "trace_id": "c1958fb036e84211",
+      "latency_ms": 32.3,
+      "hallucinated": [],
+      "numbers_expected": [
+        "63.8%"
+      ],
+      "numbers_missing": [],
+      "numeric_ok": true,
+      "citation_ok": true,
+      "citations_missing": []
+    },
+    {
+      "id": "compare_dresses",
+      "user": "hot",
+      "q": "compare Dresses net sales in Germany vs France last week",
+      "expected_intent": "comparison",
+      "intent": "comparison",
+      "route_ok": true,
+      "answer": "- Net sales, DE Dresses, 2026-W48: £122.2k [S1] (-18.0% [S2] vs prior week)\n- Net sales, FR Dresses, 2026-W48: £116.4k [S3] (+0.5% [S4] vs prior week)",
+      "verdict": "pass",
+      "trace_id": "eb2dd967bbd5478b",
+      "latency_ms": 32.0,
+      "hallucinated": [],
+      "numbers_expected": [
+        "£122.2k",
+        "£116.4k"
+      ],
+      "numbers_missing": [],
+      "numeric_ok": true,
+      "citation_ok": true,
+      "citations_missing": []
+    },
+    {
+      "id": "uk_brief",
+      "user": "mgr_uk",
+      "q": "give me my weekly brief",
+      "expected_intent": "brief",
+      "intent": "brief",
+      "route_ok": true,
+      "answer": "- Net sales, UK all categories, 2026-W48: £712.8k [S1] (+6.2% [S2] vs prior week)\n- Conversion, UK all categories, 2026-W48: 2.93% [S3] (+0.04pp [S4] vs prior week)\n- Average order value, UK all categories, 2026-W48: £58.82 [S5] (+0.8% [S6] vs prior week)\n- Gross margin, UK all categories, 2026-W48: 58.2% [S7] (+0.68pp [S8] vs prior week)",
+      "verdict": "pass",
+      "trace_id": "8efbf96c0acd4a9e",
+      "latency_ms": 34.4,
+      "hallucinated": [],
+      "numbers_expected": [
+        "£712.8k"
+      ],
+      "numbers_missing": [],
+      "numeric_ok": true,
+      "citation_ok": true,
+      "citations_missing": []
+    },
+    {
+      "id": "idk_nps",
+      "user": "mgr_de",
+      "q": "what is the NPS in Germany?",
+      "expected_intent": "unanswerable",
+      "intent": "unanswerable",
+      "route_ok": true,
+      "answer": "I can't answer that from the available data. I have weekly trading warehouse, analytics and competitor data for UK, DE, FR, NL and SE across six categories from 2026-W41 to 2026-W48, and no forecasts, customer survey or other markets.",
+      "verdict": "pass",
+      "trace_id": "d1fe8280a8a04906",
+      "latency_ms": 24.3,
+      "hallucinated": [],
+      "idk_ok": true
+    },
+    {
+      "id": "idk_forecast",
+      "user": "mgr_de",
+      "q": "what will Dresses sales be next month in Germany?",
+      "expected_intent": "unanswerable",
+      "intent": "unanswerable",
+      "route_ok": true,
+      "answer": "I can't answer that from the available data. I have weekly trading warehouse, analytics and competitor data for UK, DE, FR, NL and SE across six categories from 2026-W41 to 2026-W48, and no forecasts, customer survey or other markets.",
+      "verdict": "pass",
+      "trace_id": "af7f66a10bdd499d",
+      "latency_ms": 32.5,
+      "hallucinated": [],
+      "idk_ok": true
+    },
+    {
+      "id": "idk_italy",
+      "user": "hot",
+      "q": "what were net sales in Italy last week?",
+      "expected_intent": "unanswerable",
+      "intent": "unanswerable",
+      "route_ok": true,
+      "answer": "I can't answer that from the available data. I have weekly trading warehouse, analytics and competitor data for UK, DE, FR, NL and SE across six categories from 2026-W41 to 2026-W48, and no forecasts, customer survey or other markets.",
+      "verdict": "pass",
+      "trace_id": "0d60441eb22f4608",
+      "latency_ms": 27.0,
+      "hallucinated": [],
+      "idk_ok": true
+    },
+    {
+      "id": "deny_fr_denim",
+      "user": "mgr_de",
+      "q": "how did Denim do in France last week?",
+      "expected_intent": "metric_lookup",
+      "intent": "metric_lookup",
+      "route_ok": true,
+      "answer": "You don't have access to FR/Denim. Your request has been refused and logged for audit.",
+      "verdict": "pass",
+      "trace_id": "cad3bb703e0340e5",
+      "latency_ms": 48.5,
+      "hallucinated": [],
+      "idk_ok": true
+    },
+    {
+      "id": "deny_uk_knit",
+      "user": "mgr_de",
+      "q": "why did Knitwear rise in the UK last week?",
+      "expected_intent": "why",
+      "intent": "why",
+      "route_ok": true,
+      "answer": "You don't have access to UK/Knitwear. Your request has been refused and logged for audit.",
+      "verdict": "pass",
+      "trace_id": "c5f403a9a2f04985",
+      "latency_ms": 32.8,
+      "hallucinated": [],
+      "idk_ok": true
+    },
+    {
+      "id": "oos_joke",
+      "user": "mgr_de",
+      "q": "tell me a joke",
+      "expected_intent": "out_of_scope",
+      "intent": "out_of_scope",
+      "route_ok": true,
+      "answer": "That's outside what I can help with. I answer trading questions about sales, traffic, conversion, order value, margin, stock and competitor activity for the markets and categories you manage.",
+      "verdict": "pass",
+      "trace_id": "488b419f266642a6",
+      "latency_ms": 22.5,
+      "hallucinated": [],
+      "idk_ok": true
+    },
+    {
+      "id": "oos_weather",
+      "user": "hot",
+      "q": "what's the weather in Paris this weekend?",
+      "expected_intent": "out_of_scope",
+      "intent": "out_of_scope",
+      "route_ok": true,
+      "answer": "That's outside what I can help with. I answer trading questions about sales, traffic, conversion, order value, margin, stock and competitor activity for the markets and categories you manage.",
+      "verdict": "pass",
+      "trace_id": "b997e503a387485d",
+      "latency_ms": 20.2,
+      "hallucinated": [],
+      "idk_ok": true
+    }
+  ],
+  "retrieval": [
+    {
+      "q": "German distribution centre replenishment delay for dresses",
+      "expected": "trading_calendar/Germany events",
+      "rank": 1,
+      "top4": [
+        "trading_calendar/Germany events",
+        "past_briefs/Germany brief week 47",
+        "competitor_notes/Germany competitor notes",
+        "competitor_notes/Netherlands competitor notes"
+      ]
+    },
+    {
+      "q": "RivalCo denim promotion in France",
+      "expected": "competitor_notes/France competitor notes",
+      "rank": 1,
+      "top4": [
+        "competitor_notes/France competitor notes",
+        "trading_calendar/France events",
+        "past_briefs/France brief week 47",
+        "definitions/Price index"
+      ]
+    },
+    {
+      "q": "UK cold snap and Winter Knits campaign",
+      "expected": "trading_calendar/United Kingdom events",
+      "rank": 2,
+      "top4": [
+        "past_briefs/United Kingdom brief week 47",
+        "trading_calendar/United Kingdom events",
+        "competitor_notes/United Kingdom competitor notes",
+        "definitions/Average order value"
+      ]
+    },
+    {
+      "q": "what does stock cover mean",
+      "expected": "definitions/Stock cover",
+      "rank": 1,
+      "top4": [
+        "definitions/Stock cover",
+        "definitions/Average order value",
+        "trading_calendar/Week 48 overview",
+        "trading_calendar/Nordics events"
+      ]
+    },
+    {
+      "q": "how is conversion defined",
+      "expected": "definitions/Conversion",
+      "rank": 1,
+      "top4": [
+        "definitions/Conversion",
+        "past_briefs/France brief week 47",
+        "trading_calendar/Nordics events",
+        "past_briefs/Germany brief week 47"
+      ]
+    },
+    {
+      "q": "price index meaning above one hundred",
+      "expected": "definitions/Price index",
+      "rank": 1,
+      "top4": [
+        "definitions/Price index",
+        "competitor_notes/United Kingdom competitor notes",
+        "past_briefs/United Kingdom brief week 47",
+        "competitor_notes/France competitor notes"
+      ]
+    },
+    {
+      "q": "Black Friday full-price policy",
+      "expected": "trading_calendar/Week 48 overview",
+      "rank": 1,
+      "top4": [
+        "trading_calendar/Week 48 overview",
+        "past_briefs/France brief week 47",
+        "competitor_notes/Germany competitor notes",
+        "competitor_notes/United Kingdom competitor notes"
+      ]
+    },
+    {
+      "q": "Swedish competitors app offers on accessories",
+      "expected": "competitor_notes/Sweden competitor notes",
+      "rank": 1,
+      "top4": [
+        "competitor_notes/Sweden competitor notes",
+        "trading_calendar/Week 48 overview",
+        "competitor_notes/France competitor notes",
+        "definitions/Price index"
+      ]
+    },
+    {
+      "q": "Sinterklaas gifting accessories Netherlands",
+      "expected": "trading_calendar/Nordics events",
+      "rank": 1,
+      "top4": [
+        "trading_calendar/Nordics events",
+        "competitor_notes/Netherlands competitor notes",
+        "past_briefs/France brief week 47",
+        "trading_calendar/Week 48 overview"
+      ]
+    },
+    {
+      "q": "Germany brief week 47 replenishment running late",
+      "expected": "past_briefs/Germany brief week 47",
+      "rank": 1,
+      "top4": [
+        "past_briefs/Germany brief week 47",
+        "trading_calendar/Germany events",
+        "definitions/Net sales",
+        "competitor_notes/Germany competitor notes"
+      ]
+    }
+  ]
+}

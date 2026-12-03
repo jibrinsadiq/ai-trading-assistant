@@ -43,7 +43,7 @@ def verify(template: str, results: list[MetricResult], knowledge: KnowledgeBundl
         if norm(tok) not in allowed:
             unmatched.append(tok)
             return CANT
-        tail = text[m.end(): m.end() + 4]
+        tail = text[m.end(): m.end() + 10]
         if not re.match(r"\s?\[S\d+\]", tail):
             uncited.append(tok)
         return tok

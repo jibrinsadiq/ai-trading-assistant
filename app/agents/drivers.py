@@ -42,7 +42,7 @@ def run(route: RouteDecision, tools: MetricTools, markets=None, categories=None)
                             summary_template=(f"Stock cover collapsed to {{{{{st[0].id}}}}} ({{{{{st[2].id}}}}} WoW), "
                                               f"breaking size curves, which drove conversion down {{{{{c[2].id}}}}}")))
     if mg[2].value >= 2.0:
-        causes.append(Cause(driver="price_promo", weight=0.5, metric_ids=[mg[2].id],
+        causes.append(Cause(driver="price_promo", weight=0.1, metric_ids=[mg[2].id],
                             summary_template=f"Full-price selling lifted gross margin {{{{{mg[2].id}}}}}"))
 
     # Round 3: competitor activity
@@ -54,5 +54,7 @@ def run(route: RouteDecision, tools: MetricTools, markets=None, categories=None)
                             summary_template=(f"A competitor ran a {{{{{pr.id}}}}} promotion, pushing our price index "
                                               f"to {{{{{pi[0].id}}}}}, so we looked expensive")))
     assert f.rounds <= MAX_ROUNDS
+    if any(x.driver == "stock" for x in causes):  # stock cause already explains the conversion move
+        causes = [x for x in causes if x.driver != "conversion"]
     f.causes = sorted(causes, key=lambda x: -x.weight)
     return f

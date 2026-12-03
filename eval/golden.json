@@ -1,0 +1,214 @@
+[
+  {
+    "id": "story_de_dresses",
+    "user": "mgr_de",
+    "q": "why did Dresses drop in Germany last week?",
+    "intent": "why",
+    "numbers": [
+      "-18.0%",
+      "1.1 wks"
+    ],
+    "sources": [
+      "/sales/weekly",
+      "/stock/cover",
+      "/traffic/weekly"
+    ],
+    "knowledge": [
+      "trading_calendar"
+    ],
+    "expect_driver": "stock"
+  },
+  {
+    "id": "story_fr_denim",
+    "user": "hot",
+    "q": "why did Denim drop in France last week?",
+    "intent": "why",
+    "numbers": [
+      "-15.0%",
+      "30.0%"
+    ],
+    "sources": [
+      "/sales/weekly",
+      "/promotions",
+      "/pricing/index"
+    ],
+    "expect_driver": "competitor"
+  },
+  {
+    "id": "story_uk_knitwear",
+    "user": "hot",
+    "q": "why did Knitwear sales rise in the UK last week?",
+    "intent": "why",
+    "numbers": [
+      "+38.6%"
+    ],
+    "sources": [
+      "/sales/weekly",
+      "/traffic/weekly"
+    ],
+    "knowledge": [
+      "trading_calendar"
+    ],
+    "expect_driver": "traffic"
+  },
+  {
+    "id": "de_net_sales",
+    "user": "mgr_de",
+    "q": "what were net sales in Germany last week?",
+    "intent": "metric_lookup",
+    "numbers": [
+      "£511.5k",
+      "-4.7%"
+    ],
+    "sources": [
+      "/sales/weekly"
+    ]
+  },
+  {
+    "id": "de_conversion",
+    "user": "mgr_de",
+    "q": "what was conversion in DE last week?",
+    "intent": "metric_lookup",
+    "numbers": [
+      "2.78%"
+    ],
+    "sources": [
+      "/traffic/weekly"
+    ]
+  },
+  {
+    "id": "de_dresses_cover",
+    "user": "mgr_de",
+    "q": "what was stock cover for Dresses in Germany last week?",
+    "intent": "metric_lookup",
+    "numbers": [
+      "1.1 wks"
+    ],
+    "sources": [
+      "/stock/cover"
+    ]
+  },
+  {
+    "id": "fr_denim_price_index",
+    "user": "hot",
+    "q": "what was the price index for Denim in France last week?",
+    "intent": "metric_lookup",
+    "numbers": [
+      "118.0"
+    ],
+    "sources": [
+      "/pricing/index"
+    ]
+  },
+  {
+    "id": "uk_knit_aov_w47",
+    "user": "hot",
+    "q": "what was AOV for Knitwear in the UK in week 47?",
+    "intent": "metric_lookup",
+    "numbers": [
+      "£59.98"
+    ],
+    "sources": [
+      "/sales/weekly"
+    ]
+  },
+  {
+    "id": "se_shoes_sessions",
+    "user": "hot",
+    "q": "what were sessions for Shoes in Sweden last week?",
+    "intent": "metric_lookup",
+    "numbers": [
+      "13,821"
+    ],
+    "sources": [
+      "/traffic/weekly"
+    ]
+  },
+  {
+    "id": "uk_knit_margin",
+    "user": "hot",
+    "q": "what was gross margin for Knitwear in the UK last week?",
+    "intent": "metric_lookup",
+    "numbers": [
+      "63.8%"
+    ],
+    "sources": [
+      "/sales/weekly"
+    ]
+  },
+  {
+    "id": "compare_dresses",
+    "user": "hot",
+    "q": "compare Dresses net sales in Germany vs France last week",
+    "intent": "comparison",
+    "numbers": [
+      "£122.2k",
+      "£116.4k"
+    ],
+    "sources": [
+      "/sales/weekly"
+    ]
+  },
+  {
+    "id": "uk_brief",
+    "user": "mgr_uk",
+    "q": "give me my weekly brief",
+    "intent": "brief",
+    "numbers": [
+      "£712.8k"
+    ],
+    "sources": [
+      "/sales/weekly",
+      "/traffic/weekly"
+    ]
+  },
+  {
+    "id": "idk_nps",
+    "user": "mgr_de",
+    "q": "what is the NPS in Germany?",
+    "intent": "unanswerable",
+    "idk": true
+  },
+  {
+    "id": "idk_forecast",
+    "user": "mgr_de",
+    "q": "what will Dresses sales be next month in Germany?",
+    "intent": "unanswerable",
+    "idk": true
+  },
+  {
+    "id": "idk_italy",
+    "user": "hot",
+    "q": "what were net sales in Italy last week?",
+    "intent": "unanswerable",
+    "idk": true
+  },
+  {
+    "id": "deny_fr_denim",
+    "user": "mgr_de",
+    "q": "how did Denim do in France last week?",
+    "intent": "metric_lookup",
+    "denied": true
+  },
+  {
+    "id": "deny_uk_knit",
+    "user": "mgr_de",
+    "q": "why did Knitwear rise in the UK last week?",
+    "intent": "why",
+    "denied": true
+  },
+  {
+    "id": "oos_joke",
+    "user": "mgr_de",
+    "q": "tell me a joke",
+    "intent": "out_of_scope",
+    "idk": true
+  },
+  {
+    "id": "oos_weather",
+    "user": "hot",
+    "q": "what's the weather in Paris this weekend?",
+    "intent": "out_of_scope",
+    "idk": true
+  }
+]
